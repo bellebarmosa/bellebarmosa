@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hello World, I'm Belle 🌺
+# Hello World!! I'm Belle 🌺
 <img
   src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2000&color=F09CB2&center=true&vCenter=true&repeat=false&width=400&height=35&lines=Developer+%26+Designer"
   alt="Developer and Designer"
