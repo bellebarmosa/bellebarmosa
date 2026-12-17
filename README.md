@@ -36,6 +36,8 @@ Exploring mobile development with React Native and Expo •
 Focused on building experiences that are both useful and visually engaging •
 Always learning, designing, and bringing new ideas to life through code
 
+changing this cus why not
+
 </div> -->
 
 <div align="center">
